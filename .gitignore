@@ -1,0 +1,6 @@
+**/__pycache__/
+**/.env
+**/.conda
+# **/.venv
+**/.vscode
+**/node_modules
